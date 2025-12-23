@@ -1,0 +1,5 @@
+{
+  "name": "SmartBudget Interactive",
+  "description": "A high-performance personal finance dashboard with command-line style input for quick income and expense tracking based on a custom budget spread.",
+  "requestFramePermissions": []
+}
